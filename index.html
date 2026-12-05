@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Ring studio</title>
+    <script type="module" crossorigin src="./assets/index-vIXm_TI5.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BP5k219P.css">
+  </head>
+  <body>
+    <header id="bar">
+      <strong class="title">Ring studio</strong>
+      <div class="seg" id="views">
+        <button data-view="34" class="on">3/4</button>
+        <button data-view="top">Top</button>
+        <button data-view="profile">Through finger</button>
+        <button data-view="side">Side</button>
+      </div>
+      <label class="chk"><input type="checkbox" id="finger" /> Finger</label>
+      <label class="chk"><input type="checkbox" id="spin" /> Turntable</label>
+      <label class="inline">Compare with <select id="compare"></select></label>
+      <span class="spacer"></span>
+      <button id="copySpec">Copy spec</button>
+      <button id="specSheet">Spec sheet</button>
+      <button id="png">PNG</button>
+      <button id="glb">GLB</button>
+      <button id="stl">STL</button>
+    </header>
+    <aside id="left">
+      <h2>Proposals</h2>
+      <div id="proposals"></div>
+      <h2>Reference</h2>
+      <div id="refs"></div>
+    </aside>
+    <main id="stage">
+      <canvas id="gl"></canvas>
+      <div id="labels"></div>
+    </main>
+    <aside id="right">
+      <div id="readout"></div>
+      <div id="controls"></div>
+      <button id="reset">Reset to preset</button>
+      <h2>Notes on this proposal</h2>
+      <textarea id="notes" rows="4" placeholder="What works, what doesn't"></textarea>
+      <h2>Import spec</h2>
+      <textarea id="importText" rows="3" placeholder="Paste a copied spec (JSON)"></textarea>
+      <button id="importApply">Apply to this proposal</button>
+      <div id="status"></div>
+    </aside>
+  </body>
+</html>
